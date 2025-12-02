@@ -18,7 +18,7 @@ try {
 } catch (error) {
     console.log("Error:", error.message);
 } finally {
-    console.log("Робота завершена");
+    console.log("Completed");
 }
 
 try {
@@ -26,7 +26,7 @@ try {
 } catch (error) {
     console.log("Error:", error.message);
 } finally {
-    console.log("Робота завершена");
+    console.log("Completed");
 }
 
 try {
@@ -34,5 +34,5 @@ try {
 } catch (error) {
     console.log("Error:", error.message);
 } finally {
-    console.log("Робота завершена");
+    console.log("Completed");
 }
